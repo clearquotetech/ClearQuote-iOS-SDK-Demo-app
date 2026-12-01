@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/clearquotetech/cq-ios-sdk.git",
       "state" : {
-        "revision" : "6b2a062d805a0dd25cdceeda0909fe4dae80281e",
-        "version" : "0.2.1-beta.1"
+        "revision" : "6deb1d6fa4884a73c9982b74de87190f05170690",
+        "version" : "0.2.1"
       }
     }
   ],
