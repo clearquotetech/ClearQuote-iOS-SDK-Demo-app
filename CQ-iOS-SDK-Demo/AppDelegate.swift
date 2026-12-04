@@ -12,7 +12,10 @@ import ClearQuoteSDK
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        // Override point for customization after application launch.
+        // Touch ClearQuote.shared before the storyboard loads so SDK fonts
+        // (e.g. Exo2-SemiBold used in Main.storyboard) are registered.
+        // ClearQuote also enables IQKeyboardManager.
+        //ClearQuote.shared.locationUsage = .foregroundOnly
         #if DEBUG
         ClearQuote.shared.logsEnabled = true
         #endif

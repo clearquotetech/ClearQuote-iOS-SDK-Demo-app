@@ -15,6 +15,9 @@ final class SDKInitializationViewController: SDKDemoBaseViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
+#if DEBUG
+        ipSdkKey.text = "0a9a7630-2a46-4a85-bb25-dc13e2cdb04b.cquat"
+#endif
     }
     
     @IBAction private func onClickSaveBtn() {
@@ -29,10 +32,18 @@ final class SDKInitializationViewController: SDKDemoBaseViewController {
                 // Success
                 if (isInitialized) {
                     // Navigate to start inspection page
+                    // ClearQuote.shared.enableErrorTracking()
+                    // ClearQuote.shared.setUserForErrorTracking(
+                    //     user: CQSDKUserDetails(
+                    //         userId: "stany1",
+                    //         username: "stanydsouza",
+                    //         name: "Stany Dsouza"
+                    //     )
+                    // )
                     UIUtils.shared.navigateTo(
                         classRef: self,
                         storyBoard: Storyboards.main.asStoryBoard(),
-                        viewControllerId: ViewControllers.StartInspectionViewController.rawValue
+                        viewControllerId: ViewControllers.SDKInputViewController.rawValue
                     )
                 }
                 
