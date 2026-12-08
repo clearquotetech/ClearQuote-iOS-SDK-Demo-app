@@ -14,9 +14,11 @@ final class SDKInitializationViewController: SDKDemoBaseViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
+
+        title = "SDK Initialization"
         
 #if DEBUG
-        ipSdkKey.text = "0a9a7630-2a46-4a85-bb25-dc13e2cdb04b.cquat"
+        ipSdkKey.text = "ef6b384f-00f5-4034-976b-7ace1fc38d99.cquat"
 #endif
     }
     
@@ -40,11 +42,7 @@ final class SDKInitializationViewController: SDKDemoBaseViewController {
                     //         name: "Stany Dsouza"
                     //     )
                     // )
-                    UIUtils.shared.navigateTo(
-                        classRef: self,
-                        storyBoard: Storyboards.main.asStoryBoard(),
-                        viewControllerId: ViewControllers.SDKInputViewController.rawValue
-                    )
+                    UIUtils.shared.navigateToHome(classRef: self)
                 }
                 
                 // Failure

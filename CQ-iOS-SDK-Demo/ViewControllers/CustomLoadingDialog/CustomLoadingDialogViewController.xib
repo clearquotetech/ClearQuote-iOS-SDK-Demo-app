@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Author: Stany Dsouza -->
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CustomLoadingDialogViewController" customModule="CQ_iOS_SDK_Demo" customModuleProvider="target">
+            <connections>
+                <outlet property="lbMessage" destination="Ps9-ZL-T59" id="HIc-ib-jem"/>
+                <outlet property="loader" destination="sGz-yZ-svB" id="8Hg-jM-Wqf"/>
+                <outlet property="view" destination="yO5-6q-IoH" id="cld-OT-vw"/>
+                <outlet property="vwContainer" destination="G2O-HS-ZSJ" id="eaK-mH-I4N"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="yO5-6q-IoH">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="G2O-HS-ZSJ" userLabel="Container">
+                    <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="Q1c-px-u1h">
+                            <rect key="frame" x="0.0" y="300.66666666666669" width="393" height="65"/>
+                            <subviews>
+                                <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="sGz-yZ-svB" userLabel="Loader">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="30"/>
+                                    <color key="tintColor" systemColor="systemBlueColor"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="30" id="Vh3-gG-Fqo"/>
+                                    </constraints>
+                                    <color key="color" systemColor="linkColor"/>
+                                </activityIndicatorView>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Loading..." textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ps9-ZL-T59">
+                                    <rect key="frame" x="0.0" y="45" width="393" height="20"/>
+                                    <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="17"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="Q1c-px-u1h" firstAttribute="centerY" secondItem="G2O-HS-ZSJ" secondAttribute="centerY" id="MV6-jV-4W3"/>
+                        <constraint firstItem="Q1c-px-u1h" firstAttribute="centerX" secondItem="G2O-HS-ZSJ" secondAttribute="centerX" id="cyF-CP-yUr"/>
+                        <constraint firstItem="Q1c-px-u1h" firstAttribute="leading" secondItem="G2O-HS-ZSJ" secondAttribute="leading" id="in7-ne-1RR"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="N5c-Zb-VSU"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="G2O-HS-ZSJ" firstAttribute="leading" secondItem="N5c-Zb-VSU" secondAttribute="leading" id="9cv-bb-XXA"/>
+                <constraint firstItem="N5c-Zb-VSU" firstAttribute="bottom" secondItem="G2O-HS-ZSJ" secondAttribute="bottom" id="9lW-4J-sJv"/>
+                <constraint firstItem="G2O-HS-ZSJ" firstAttribute="top" secondItem="N5c-Zb-VSU" secondAttribute="top" id="fvS-kd-ZIu"/>
+                <constraint firstItem="G2O-HS-ZSJ" firstAttribute="centerX" secondItem="yO5-6q-IoH" secondAttribute="centerX" id="h3W-vp-sbt"/>
+            </constraints>
+            <point key="canvasLocation" x="0.0" y="0.0"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="linkColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.53333333333333333" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

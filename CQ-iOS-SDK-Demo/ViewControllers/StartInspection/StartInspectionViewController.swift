@@ -11,7 +11,6 @@ import ClearQuoteSDK
 class StartInspectionViewController: SDKDemoBaseViewController {
     @IBOutlet private weak var lbInputSummary: UILabel!
     @IBOutlet private weak var inputSummaryScrollView: UIScrollView!
-    @IBOutlet private weak var lbDemoAppVersion: UILabel!
     @IBOutlet private weak var lbCQSDKVersion: UILabel!
     @IBOutlet weak var offlineSwitch: UISwitch!
 
@@ -28,8 +27,8 @@ class StartInspectionViewController: SDKDemoBaseViewController {
     }
 
     private func setupView() {
+        title = "Start Inspection"
         lbInputSummary.text = inspectionInput.summaryText
-        lbDemoAppVersion.text = "Demo App version: \(Utils.shared.getAppVersion())"
         lbCQSDKVersion.text = "CQ SDK Version: \(ClearQuote.shared.getCurrentSDKVersion())"
         inputSummaryScrollView.setContentHuggingPriority(.defaultLow, for: .vertical)
         inputSummaryScrollView.setContentCompressionResistancePriority(.defaultLow, for: .vertical)
@@ -116,19 +115,6 @@ class StartInspectionViewController: SDKDemoBaseViewController {
         )
     }
 
-    @IBAction private func onClickBtnManualSync() {
-        ClearQuote.shared.initiateOfflineInspectionsSync()
-    }
-
-    @IBAction private func onClickBtnLogout() {
-        ClearQuote.shared.logout()
-        DemoAppDefaults.shared.clearAll()
-        UIUtils.shared.navigateTo(
-            classRef: self,
-            storyBoard: Storyboards.main.asStoryBoard(),
-            viewControllerId: ViewControllers.SDKDemoAppMainViewController.rawValue
-        )
-    }
 }
 
 extension StartInspectionViewController: ClearQuoteSDKDelegate {

@@ -114,9 +114,6 @@ class SDKInputViewController: SDKDemoBaseViewController {
     @IBOutlet private weak var ipDialCode: UITextField!
     @IBOutlet private weak var ipPhoneNumber: UITextField!
     @IBOutlet private weak var lbDealerCode: UILabel!
-    @IBOutlet private weak var lbUsername: UILabel!
-    @IBOutlet private weak var lbSdkKey: UILabel!
-    @IBOutlet private weak var lbDemoAppVersion: UILabel!
     @IBOutlet private weak var lbCQSDKVersion: UILabel!
 
     override func viewDidLoad() {
@@ -125,14 +122,11 @@ class SDKInputViewController: SDKDemoBaseViewController {
     }
 
     private func setupView() {
-        UIUtils.shared.hideBackButtonInNavigationController(classRef: self)
+        title = "Input"
         configureInputFields()
         ipPhoneNumber.keyboardType = .phonePad
         ipDialCode.keyboardType = .phonePad
         lbDealerCode.text = "Dealer Code: \(ClearQuote.shared.getCurrentDealerCode() ?? "")"
-        lbUsername.text = "Username: \(ClearQuote.shared.getCurrentUserName() ?? "")"
-        lbSdkKey.text = "Sdk key: \(ClearQuote.shared.getCurrentSDKKey())"
-        lbDemoAppVersion.text = "Demo App version: \(Utils.shared.getAppVersion())"
         lbCQSDKVersion.text = "CQ SDK Version: \(ClearQuote.shared.getCurrentSDKVersion())"
     }
 
@@ -166,24 +160,9 @@ class SDKInputViewController: SDKDemoBaseViewController {
     }
 
     @IBAction private func onClickBtnNext() {
-        let storyboard = Storyboards.main.asStoryBoard()
-        guard let viewController = storyboard.instantiateViewController(
-            withIdentifier: ViewControllers.StartInspectionViewController.rawValue
-        ) as? StartInspectionViewController else {
-            return
-        }
+        let viewController = StartInspectionViewController()
         viewController.inspectionInput = makeInspectionInput()
         navigationController?.pushViewController(viewController, animated: true)
-    }
-
-    @IBAction private func onClickBtnLogout() {
-        ClearQuote.shared.logout()
-        DemoAppDefaults.shared.clearAll()
-        UIUtils.shared.navigateTo(
-            classRef: self,
-            storyBoard: Storyboards.main.asStoryBoard(),
-            viewControllerId: ViewControllers.SDKDemoAppMainViewController.rawValue
-        )
     }
 
     private func makeInspectionInput() -> SDKInspectionInput {

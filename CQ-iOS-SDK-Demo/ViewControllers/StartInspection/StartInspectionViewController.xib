@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Exo2-SemiBold.ttf">
+            <string>Exo2-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="StartInspectionViewController" customModule="CQ_iOS_SDK_Demo" customModuleProvider="target">
+            <connections>
+                <outlet property="inputSummaryScrollView" destination="siv-SC-001" id="siv-OT-scr"/>
+                <outlet property="lbCQSDKVersion" destination="siv-LB-ver" id="siv-OT-ver"/>
+                <outlet property="lbInputSummary" destination="siv-LB-sum" id="siv-OT-sum"/>
+                <outlet property="offlineSwitch" destination="siv-SW-off" id="siv-OT-off"/>
+                <outlet property="view" destination="siv-VW-001" id="siv-OT-vw"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="siv-VW-001">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="siv-ST-001">
+                    <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="siv-DV-001" customClass="DividerView" customModule="CQ_iOS_SDK_Demo" customModuleProvider="target">
+                            <rect key="frame" x="16" y="0.0" width="361" height="2"/>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="2" id="siv-HT-001"/>
+                            </constraints>
+                        </view>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Inspection Input" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="siv-LB-sec">
+                            <rect key="frame" x="16" y="12" width="361" height="20.333333333333329"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="siv-SC-001">
+                            <rect key="frame" x="16" y="42.333333333333343" width="361" height="392.33333333333326"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="siv-LB-sum">
+                                    <rect key="frame" x="0.0" y="0.0" width="361" height="0.0"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <constraints>
+                                <constraint firstItem="siv-LB-sum" firstAttribute="leading" secondItem="siv-SC-001" secondAttribute="leading" id="siv-CS-001"/>
+                                <constraint firstItem="siv-LB-sum" firstAttribute="top" secondItem="siv-SC-001" secondAttribute="top" id="siv-CS-002"/>
+                                <constraint firstAttribute="bottom" secondItem="siv-LB-sum" secondAttribute="bottom" id="siv-CS-003"/>
+                                <constraint firstItem="siv-LB-sum" firstAttribute="width" secondItem="siv-SC-001" secondAttribute="width" id="siv-CS-004"/>
+                                <constraint firstAttribute="trailing" secondItem="siv-LB-sum" secondAttribute="trailing" id="siv-CS-005"/>
+                            </constraints>
+                        </scrollView>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="siv-OF-001">
+                            <rect key="frame" x="16" y="444.66666666666663" width="361" height="50"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Offline Mode " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="siv-LB-off">
+                                    <rect key="frame" x="0.0" y="0.0" width="99.333333333333329" height="50"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="50" id="siv-HT-off"/>
+                                        <constraint firstAttribute="width" constant="99.329999999999998" id="siv-WD-off"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="Exo2-SemiBold" family="Exo 2" pointSize="16"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="siv-SW-off" customClass="CQSwitch" customModule="CQ_iOS_SDK_Demo" customModuleProvider="target">
+                                    <rect key="frame" x="109.33333333333331" y="9.6666666666667425" width="51" height="31"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="31" id="siv-HT-sw"/>
+                                        <constraint firstAttribute="width" constant="49" id="siv-WD-sw"/>
+                                    </constraints>
+                                    <color key="onTintColor" name="teal_color"/>
+                                    <connections>
+                                        <action selector="onChangeOfflineSwitchValue:" destination="-1" eventType="touchUpInside" id="siv-AC-off"/>
+                                    </connections>
+                                </switch>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="siv-SW-off" firstAttribute="leading" secondItem="siv-LB-off" secondAttribute="trailing" constant="10" id="siv-CN-001"/>
+                                <constraint firstItem="siv-SW-off" firstAttribute="centerY" secondItem="siv-OF-001" secondAttribute="centerY" id="siv-CN-002"/>
+                                <constraint firstItem="siv-LB-off" firstAttribute="top" secondItem="siv-OF-001" secondAttribute="top" id="siv-CN-003"/>
+                                <constraint firstAttribute="bottom" secondItem="siv-LB-off" secondAttribute="bottom" id="siv-CN-004"/>
+                                <constraint firstItem="siv-LB-off" firstAttribute="leading" secondItem="siv-OF-001" secondAttribute="leading" id="siv-CN-005"/>
+                            </constraints>
+                        </view>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="siv-BT-st1">
+                            <rect key="frame" x="16" y="504.66666666666669" width="361" height="70.666666666666686"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="filled" title="Start Inspection"/>
+                            <connections>
+                                <action selector="onClickBtnStartInspection" destination="-1" eventType="touchUpInside" id="siv-AC-st1"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="siv-BT-st2">
+                            <rect key="frame" x="16" y="585.33333333333337" width="361" height="34.333333333333371"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="filled" title="Start Inspection : Skip Input"/>
+                            <connections>
+                                <action selector="onClickBtnStartInspectionSkipInput" destination="-1" eventType="touchUpInside" id="siv-AC-st2"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CQ SDK version:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="siv-LB-ver">
+                            <rect key="frame" x="16" y="629.66666666666663" width="361" height="20.333333333333371"/>
+                            <fontDescription key="fontDescription" type="system" weight="light" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <edgeInsets key="layoutMargins" top="0.0" left="16" bottom="16" right="16"/>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="siv-SA-001"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="siv-ST-001" firstAttribute="leading" secondItem="siv-SA-001" secondAttribute="leading" id="siv-CV-001"/>
+                <constraint firstItem="siv-SA-001" firstAttribute="trailing" secondItem="siv-ST-001" secondAttribute="trailing" id="siv-CV-002"/>
+                <constraint firstItem="siv-ST-001" firstAttribute="top" secondItem="siv-SA-001" secondAttribute="top" id="siv-CV-003"/>
+                <constraint firstItem="siv-SA-001" firstAttribute="bottom" secondItem="siv-ST-001" secondAttribute="bottom" id="siv-CV-004"/>
+            </constraints>
+            <point key="canvasLocation" x="0.0" y="0.0"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="teal_color">
+            <color red="0.16470588235294117" green="0.71372549019607845" blue="0.71372549019607845" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

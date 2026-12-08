@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Author: Stany Dsouza -->
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="SDKInitializationViewController" customModule="CQ_iOS_SDK_Demo" customModuleProvider="target">
+            <connections>
+                <outlet property="ipSdkKey" destination="aAB-dW-rNP" id="2fc-Je-2DL"/>
+                <outlet property="view" destination="QPY-IE-NNt" id="ini-OT-vw"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="QPY-IE-NNt">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="Iy7-lR-rqT">
+                    <rect key="frame" x="0.0" y="59" width="393" height="89"/>
+                    <subviews>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter SDK key" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="aAB-dW-rNP">
+                            <rect key="frame" x="16" y="0.0" width="361" height="34"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                        </textField>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mRn-q3-fEl">
+                            <rect key="frame" x="16" y="54" width="361" height="35"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2h0-pm-E3c">
+                                    <rect key="frame" x="150" y="0.0" width="61" height="35"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="filled" title="Save"/>
+                                    <connections>
+                                        <action selector="onClickSaveBtn" destination="-1" eventType="touchDown" id="5Pz-54-wKk"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="2h0-pm-E3c" firstAttribute="top" secondItem="mRn-q3-fEl" secondAttribute="top" id="6sx-1o-uz4"/>
+                                <constraint firstItem="2h0-pm-E3c" firstAttribute="centerX" secondItem="mRn-q3-fEl" secondAttribute="centerX" id="MJ8-8d-qQI"/>
+                                <constraint firstAttribute="height" constant="35" id="RTo-dr-Te3"/>
+                                <constraint firstItem="2h0-pm-E3c" firstAttribute="centerY" secondItem="mRn-q3-fEl" secondAttribute="centerY" id="Xw9-3s-Naz"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <edgeInsets key="layoutMargins" top="0.0" left="16" bottom="0.0" right="16"/>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="GCl-11-CGQ"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="GCl-11-CGQ" firstAttribute="trailing" secondItem="Iy7-lR-rqT" secondAttribute="trailing" id="9zR-s6-oN8"/>
+                <constraint firstItem="Iy7-lR-rqT" firstAttribute="leading" secondItem="GCl-11-CGQ" secondAttribute="leading" id="DVC-Gj-mYG"/>
+                <constraint firstItem="Iy7-lR-rqT" firstAttribute="top" secondItem="GCl-11-CGQ" secondAttribute="top" id="jSS-1s-4N4"/>
+            </constraints>
+            <point key="canvasLocation" x="0.0" y="0.0"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

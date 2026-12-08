@@ -26,16 +26,11 @@ class SplashScreenViewController: SDKDemoBaseViewController {
                         ClearQuote.shared.refreshVehicles()
                     }
                     
-                    UIUtils.shared.navigateTo(
-                        classRef: self,
-                        storyBoard: Storyboards.main.asStoryBoard(),
-                        viewControllerId: ViewControllers.SDKInputViewController.rawValue
-                    )
+                    UIUtils.shared.navigateToHome(classRef: self)
                 } else {
                     UIUtils.shared.navigateTo(
                         classRef: self,
-                        storyBoard: Storyboards.main.asStoryBoard(),
-                        viewControllerId: ViewControllers.SDKDemoAppMainViewController.rawValue
+                        viewController: SDKDemoAppMainViewController()
                     )
                 }
             }

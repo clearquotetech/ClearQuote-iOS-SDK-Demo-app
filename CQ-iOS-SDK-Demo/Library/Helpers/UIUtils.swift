@@ -8,18 +8,21 @@
 import Foundation
 import UIKit
 
-class UIUtils {
+final class UIUtils {
     static let shared = UIUtils()
     private init() {}
     
     
     func navigateTo(
         classRef: UIViewController,
-        storyBoard: UIStoryboard,
-        viewControllerId: String
+        viewController: UIViewController
     ) {
-        let viewController = storyBoard.instantiateViewController(withIdentifier: viewControllerId)
         classRef.navigationController?.pushViewController(viewController, animated: true)
+    }
+    
+    
+    func navigateToHome(classRef: UIViewController) {
+        classRef.navigationController?.pushViewController(SDKDemoHomeViewController(), animated: true)
     }
     
     
@@ -37,7 +40,7 @@ class UIUtils {
         msg: String?
     ) -> CustomLoadingDialogViewController {
         // Instantiate view controller
-        let viewController = Storyboards.customDialogs.asStoryBoard().instantiateViewController(withIdentifier: ViewControllers.CustomLoadingDialogViewController.rawValue) as! CustomLoadingDialogViewController
+        let viewController = CustomLoadingDialogViewController()
         viewController.message = msg ?? ""
         
         // Set styles
@@ -56,7 +59,7 @@ class UIUtils {
     ) {
         DispatchQueue.main.async {
             // Instantiate view controller
-            let viewController = Storyboards.customDialogs.asStoryBoard().instantiateViewController(withIdentifier: ViewControllers.StartInspectionResultDialogViewController.rawValue) as! StartInspectionResultDialogViewController
+            let viewController = StartInspectionResultDialogViewController()
         
             // Set styles
             viewController.modalPresentationStyle = .custom

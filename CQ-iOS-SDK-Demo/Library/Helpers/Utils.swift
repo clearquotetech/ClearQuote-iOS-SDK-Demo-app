@@ -7,7 +7,7 @@
 
 import Foundation
 
-class Utils {
+final class Utils {
     static let shared = Utils()
     
     private init() {}

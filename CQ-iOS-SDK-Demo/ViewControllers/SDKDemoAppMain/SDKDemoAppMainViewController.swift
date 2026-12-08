@@ -40,20 +40,12 @@ class SDKDemoAppMainViewController: SDKDemoBaseViewController {
                 ClearQuote.shared.refreshVehicles()
             }
             // Navigate to start inspection page
-            UIUtils.shared.navigateTo(
-                classRef: self,
-                storyBoard: Storyboards.main.asStoryBoard(),
-                viewControllerId: ViewControllers.SDKInputViewController.rawValue
-            )
+            UIUtils.shared.navigateToHome(classRef: self)
         }
     }
 
     // Actions
     @IBAction private func onClickBtnConfigureKey() {
-        UIUtils.shared.navigateTo(
-            classRef: self,
-            storyBoard: Storyboards.main.asStoryBoard(),
-            viewControllerId: ViewControllers.SDKInitializationViewController.rawValue
-        )
+        UIUtils.shared.navigateTo(classRef: self, viewController: SDKInitializationViewController())
     }
 }
