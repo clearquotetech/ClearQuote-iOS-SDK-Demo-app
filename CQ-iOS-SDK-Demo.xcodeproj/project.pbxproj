@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A4AC7E6030CA943F00C93971 /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A4AC7E5F30CA943F00C93971 /* IQKeyboardManagerSwift */; };
 		A4CB29213029DF6E0047C41A /* ClearQuoteSDK in Frameworks */ = {isa = PBXBuildFile; productRef = A4CB29203029DF6E0047C41A /* ClearQuoteSDK */; };
 /* End PBXBuildFile section */
 
@@ -44,6 +45,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A4CB29213029DF6E0047C41A /* ClearQuoteSDK in Frameworks */,
+				A4AC7E6030CA943F00C93971 /* IQKeyboardManagerSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,6 +100,7 @@
 			name = "CQ-iOS-SDK-Demo";
 			packageProductDependencies = (
 				A4CB29203029DF6E0047C41A /* ClearQuoteSDK */,
+				A4AC7E5F30CA943F00C93971 /* IQKeyboardManagerSwift */,
 			);
 			productName = "CQ-iOS-SDK-Demo";
 			productReference = A4BD74F22FB85C150047D12C /* CQ-iOS-SDK-Demo.app */;
@@ -129,6 +132,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				A4CB291F3029DF6E0047C41A /* XCRemoteSwiftPackageReference "cq-ios-sdk" */,
+				A4AC7E5E30CA943F00C93971 /* XCRemoteSwiftPackageReference "iqkeyboardmanager" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A4BD74F32FB85C150047D12C /* Products */;
@@ -388,17 +392,30 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		A4AC7E5E30CA943F00C93971 /* XCRemoteSwiftPackageReference "iqkeyboardmanager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hackiftekhar/iqkeyboardmanager";
+			requirement = {
+				kind = exactVersion;
+				version = 6.5.16;
+			};
+		};
 		A4CB291F3029DF6E0047C41A /* XCRemoteSwiftPackageReference "cq-ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/clearquotetech/cq-ios-sdk.git";
 			requirement = {
 				kind = exactVersion;
-				version = "0.2.2-beta.2";
+				version = "0.2.2-beta.3";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		A4AC7E5F30CA943F00C93971 /* IQKeyboardManagerSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A4AC7E5E30CA943F00C93971 /* XCRemoteSwiftPackageReference "iqkeyboardmanager" */;
+			productName = IQKeyboardManagerSwift;
+		};
 		A4CB29203029DF6E0047C41A /* ClearQuoteSDK */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = A4CB291F3029DF6E0047C41A /* XCRemoteSwiftPackageReference "cq-ios-sdk" */;

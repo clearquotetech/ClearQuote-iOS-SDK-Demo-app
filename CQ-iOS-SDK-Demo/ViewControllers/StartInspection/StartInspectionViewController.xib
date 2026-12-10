@@ -97,6 +97,14 @@
                                 <constraint firstItem="siv-LB-off" firstAttribute="leading" secondItem="siv-OF-001" secondAttribute="leading" id="siv-CN-005"/>
                             </constraints>
                         </view>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="siv-BT-dl1">
+                            <rect key="frame" x="16" y="504.66666666666669" width="361" height="34.333333333333371"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="filled" title="Download Configuration"/>
+                            <connections>
+                                <action selector="onClickBtnDownloadConfiguration" destination="-1" eventType="touchUpInside" id="siv-AC-dl1"/>
+                            </connections>
+                        </button>
                         <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="siv-BT-st1">
                             <rect key="frame" x="16" y="504.66666666666669" width="361" height="70.666666666666686"/>
                             <state key="normal" title="Button"/>

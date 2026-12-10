@@ -76,6 +76,10 @@ class StartInspectionViewController: SDKDemoBaseViewController {
         isOffline = ClearQuote.shared.isOffline
     }
 
+    @IBAction private func onClickBtnDownloadConfiguration() {
+        checkConfigDownload()
+    }
+
     @IBAction private func onClickBtnStartInspection() {
         ClearQuote.shared.startInspection(
             baseVC: self,
