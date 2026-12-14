@@ -1,13 +1,22 @@
 {
-  "originHash" : "7d80d89740420339cf4fd152fd471a70bedc8e69179b5da2c17266f1601de3f2",
+  "originHash" : "23e9ce718f319ebed2fbd004244c25cf239b2f6c834327e88d00bacaac456943",
   "pins" : [
     {
       "identity" : "cq-ios-sdk",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/clearquotetech/cq-ios-sdk.git",
       "state" : {
-        "revision" : "6deb1d6fa4884a73c9982b74de87190f05170690",
-        "version" : "0.2.1"
+        "revision" : "e058ba44bbe67561c072ff162f33acc3fa3d24e1",
+        "version" : "0.2.2"
+      }
+    },
+    {
+      "identity" : "iqkeyboardmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/hackiftekhar/iqkeyboardmanager",
+      "state" : {
+        "revision" : "c00b1ae9fa1ad8af4465bb6ca901f6943fc98eba",
+        "version" : "6.5.16"
       }
     }
   ],
