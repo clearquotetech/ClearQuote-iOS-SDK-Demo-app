@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import ClearQuoteSDK
 
 
 struct CQSDKDemoAppDefaults: Codable {
@@ -46,7 +47,7 @@ class DemoAppDefaults {
             guard let encodedData = try? encoder.encode(
                 newValue
             ) else {
-                print("Failure while encoding DemoAppDefaults.preferences")
+                CQLog.info("Failure while encoding DemoAppDefaults.preferences")
                 return
             }
             
