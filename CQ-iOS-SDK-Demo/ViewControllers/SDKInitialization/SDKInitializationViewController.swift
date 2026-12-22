@@ -16,7 +16,6 @@ final class SDKInitializationViewController: SDKDemoBaseViewController {
         super.viewDidLoad()
 
         title = "SDK Initialization"
-        
     }
     
     @IBAction private func onClickSaveBtn() {
